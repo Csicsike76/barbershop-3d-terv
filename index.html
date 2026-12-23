@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="hu" class="tolt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barbershop – bútorok, színek, árak 3D-ben</title>
+<meta name="description" content="A szatmári barbershop 8×4 m-es terve 3D-ben: valódi bútorok élő cseréje árakkal, és minden felület színe változtatható.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f2a24">
+<meta name="color-scheme" content="dark light">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="fetch" href="i18n/hu.json" crossorigin>
+</head>
+<body>
+<!-- ez az egyetlen beégetett szöveg: akkor jelenik meg, ha maga a nyelvi fájl sem jött le -->
+<div class="betoltes-hiba" id="betoltes-hiba" role="alert" hidden><p>Az oldal most nem töltődött be. Nézd meg az internetet, és próbáld újra.</p><button type="button" id="betoltes-ujra">Újratöltés</button></div>
+<a class="ugro" href="#panel" data-i18n="nav.ugras"></a>
+<header class="fej">
+  <div class="fej-nev"><strong data-i18n="fej.cim"></strong><span data-i18n="fej.alcim"></span></div>
+  <button class="telepit" id="telepit" type="button" hidden data-i18n="pwa.telepit"></button>
+</header>
+
+<main class="fo">
+  <section class="szinpad" aria-labelledby="szinpad-cim">
+    <h1 id="szinpad-cim" class="rejtett" data-i18n="szinpad.cim"></h1>
+    <div class="vaszon" id="vaszon"></div>
+    <p class="allapot" id="allapot" role="status" data-i18n="allapot.tolt"></p>
+    <div class="nezetek" role="group" data-i18n-aria="nezet.csoport">
+      <button type="button" disabled data-nezet="bejarat" data-i18n="nezet.bejarat"></button>
+      <button type="button" disabled data-nezet="hatulrol" data-i18n="nezet.hatulrol"></button>
+      <button type="button" disabled data-nezet="allasok" data-i18n="nezet.allasok"></button>
+      <button type="button" disabled data-nezet="hajmoso" data-i18n="nezet.hajmoso"></button>
+      <button type="button" disabled data-nezet="recepcio" data-i18n="nezet.recepcio"></button>
+      <button type="button" disabled data-nezet="felulrol" data-i18n="nezet.felulrol"></button>
+    </div>
+  </section>
+
+  <aside class="panel" id="panel" aria-labelledby="panel-cim">
+    <nav class="ugrok" data-i18n-aria="ugrok.cim">
+      <button type="button" data-ugrik="panel-cim" data-i18n="panel.butorok"></button>
+      <button type="button" data-ugrik="szinek-cim" data-i18n="panel.cim"></button>
+      <button type="button" data-ugrik="fotok-cim" data-i18n="ugrok.fotok"></button>
+    </nav>
+    <h2 id="panel-cim" tabindex="-1" data-i18n="panel.butorok"></h2>
+    <p class="segit" data-i18n="panel.butorsegit"></p>
+    <div id="butorok"></div>
+    <div class="ossz" role="status" aria-live="polite"><h3 data-i18n="ossz.cim"></h3><strong id="ossz"></strong><p id="ossz-ajanlat"></p><p id="ossz-megj" class="segit"></p></div>
+    <h2 id="szinek-cim" tabindex="-1" data-i18n="panel.cim"></h2>
+    <p class="segit" data-i18n="panel.szinsegit"></p>
+    <h3 data-i18n="panel.palettak"></h3>
+    <div class="palettak" id="palettak" role="group" data-i18n-aria="panel.palettak"></div>
+    <label class="lecfal"><input type="checkbox" id="lecfal"><span data-i18n="lecfal.cim"></span></label>
+    <h3 data-i18n="panel.feluletek"></h3>
+    <ul class="feluletek" id="feluletek"></ul>
+    <div class="gombok">
+      <button type="button" id="link" data-i18n="gomb.link"></button>
+      <button type="button" id="alap" class="masodlagos" data-i18n="gomb.alap"></button>
+    </div>
+    <p class="uzenet" id="uzenet" role="status"></p>
+    <section class="fotok" aria-labelledby="fotok-cim">
+      <h2 id="fotok-cim" tabindex="-1" data-i18n="fotok.cim"></h2>
+      <p data-i18n="fotok.segit"></p>
+      <div class="foto-racs" id="foto-racs"></div>
+    </section>
+    <p class="lab"><span data-i18n="lab.szoveg"></span></p>
+  </aside>
+</main>
+
+<div class="ios-sugo" id="ios-sugo" hidden role="dialog" aria-modal="true" aria-labelledby="ios-cim">
+  <div class="ios-doboz"><h2 id="ios-cim" data-i18n="pwa.ios_cim"></h2><p data-i18n="pwa.ios_szoveg"></p>
+  <button type="button" id="ios-zar" data-i18n="pwa.rendben"></button></div>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

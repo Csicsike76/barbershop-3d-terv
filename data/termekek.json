@@ -1,0 +1,20 @@
+{
+  "penznem": "lej",
+  "frissitve": "2026-12-22",
+  "csoportok": [
+    {"id": "szek", "db": 4, "valaszt": [
+      {"id": "A", "modell": "t_10", "ar": 3490, "link": "https://barnacosmetics.ro/produs/scaun-de-frizerie-gabbiano-visionerio-155245-negru/"},
+      {"id": "B", "modell": "t_11", "ar": 3690, "link": "https://barnacosmetics.ro/produs/scaun-de-frizerie-gabbiano-francesco-153411-negru/"},
+      {"id": "C", "modell": "t_12", "ar": 2490, "link": "https://barnacosmetics.ro/produs/scaun-de-frizer-athena-155289-negru/"}]},
+    {"id": "noi", "db": 1, "valaszt": [
+      {"id": "A", "modell": "t_20", "ar": 1890, "link": "https://barnacosmetics.ro/produs/scaun-coafor-gabbiano-burgos-146706-negru/"},
+      {"id": "B", "modell": "t_21", "ar": 2190, "link": "https://barnacosmetics.ro/produs/scaun-coafor-gabbiano-porto-148043-negru/"}]},
+    {"id": "allas", "db": 5, "valaszt": [
+      {"id": "A", "modell": "t_30", "ar": null},
+      {"id": "B", "modell": "t_31", "ar": 2769.9, "link": "https://snabeauty.ro/post-de-lucru-oglinda-de-perete-coafor-si-frizerie/5556.htm"}]},
+    {"id": "hajmoso", "db": 2, "valaszt": [
+      {"id": "A", "modell": "t_40", "ar": 3290, "link": "https://barnacosmetics.ro/produs/aparat-de-spalat-par-gabbiano-bilbao-154210-gri-bej/"},
+      {"id": "B", "modell": "t_41", "ar": 6690, "link": "https://barnacosmetics.ro/produs/scafa-gabbiano-sylvia-plus-155839-bej/"}]},
+    {"id": "recepcio", "db": 1, "valaszt": [{"id": "A", "modell": "t_50", "ar": null}]}
+  ]
+}

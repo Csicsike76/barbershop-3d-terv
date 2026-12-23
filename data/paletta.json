@@ -1,0 +1,132 @@
+{
+ "feluletek": {
+  "szek_karpit": "Férfi székek kárpitja",
+  "szek_noi_karpit": "Női szék kárpitja",
+  "szek_vaz": "Székek váza és talpa",
+  "fal_also": "Alsó falpanel (mosható)",
+  "fal_felso": "Felső fal és oldalfalak",
+  "tegla": "Téglafal",
+  "butor_fa": "Bútor fa (pultlapok, polcok)",
+  "butor_front": "Bútor frontok (fiókok, ajtók)",
+  "pult": "Recepciós pult",
+  "padlo": "Padló",
+  "fem": "Fém díszítés (tükörkeret, fogantyú)",
+  "mennyezet": "Mennyezet"
+ },
+ "palettak": [
+  {
+   "id": "eredeti",
+   "nev": "Az eredeti terv színei",
+   "lecfal": false,
+   "szinek": {
+    "szek_karpit": "#59604F",
+    "szek_noi_karpit": "#D9929C",
+    "szek_vaz": "#C9C9C9",
+    "fal_also": "#D5EAE0",
+    "fal_felso": "#F7F5F0",
+    "tegla": "#F1EEE7",
+    "butor_fa": "#A97F5A",
+    "butor_front": "#5C6353",
+    "pult": "#A97F5A",
+    "padlo": "#CDB495",
+    "fem": "#C2A063",
+    "mennyezet": "#FAF9F6"
+   }
+  },
+  {
+   "id": "mentatolgy",
+   "nev": "Lágy menta és természetes tölgy",
+   "lecfal": true,
+   "szinek": {
+    "szek_karpit": "#A8B9AC",
+    "szek_noi_karpit": "#C9A88F",
+    "szek_vaz": "#E8E8E2",
+    "fal_also": "#DDE9E1",
+    "fal_felso": "#F7F7F1",
+    "tegla": "#E8EEE7",
+    "butor_fa": "#D6B994",
+    "butor_front": "#F1F1E9",
+    "pult": "#C7D9CE",
+    "padlo": "#D8C6A7",
+    "fem": "#B9BDB5",
+    "mennyezet": "#FFFFFF"
+   }
+  },
+  {
+   "id": "mentafeny",
+   "nev": "Mentafény, meleg fa, sárgaréz",
+   "lecfal": true,
+   "szinek": {
+    "szek_karpit": "#8FA89C",
+    "szek_noi_karpit": "#C99A86",
+    "szek_vaz": "#2E3532",
+    "fal_also": "#DCE6E0",
+    "fal_felso": "#F5F3EE",
+    "tegla": "#E7E2D8",
+    "butor_fa": "#CBB292",
+    "butor_front": "#E9ECE6",
+    "pult": "#D8C8B4",
+    "padlo": "#B89F80",
+    "fem": "#B6986C",
+    "mennyezet": "#F7F6F2"
+   }
+  },
+  {
+   "id": "legiesmenta",
+   "nev": "Légies menta és homok",
+   "lecfal": true,
+   "szinek": {
+    "szek_karpit": "#9BB8A8",
+    "szek_noi_karpit": "#C9A99A",
+    "szek_vaz": "#5C5C5C",
+    "fal_also": "#E4F0EA",
+    "fal_felso": "#F8FAF9",
+    "tegla": "#D8E8E0",
+    "butor_fa": "#D6C4A8",
+    "butor_front": "#F2F0EB",
+    "pult": "#D6C4A8",
+    "padlo": "#E0D2BC",
+    "fem": "#A8A8A0",
+    "mennyezet": "#FFFFFF"
+   }
+  },
+  {
+   "id": "zsalyavaszon",
+   "nev": "Zsálya, len és tölgy",
+   "lecfal": true,
+   "szinek": {
+    "szek_karpit": "#7E9A86",
+    "szek_noi_karpit": "#C98F78",
+    "szek_vaz": "#6F6A60",
+    "fal_also": "#CFD8CB",
+    "fal_felso": "#F1EFE7",
+    "tegla": "#E8E1D3",
+    "butor_fa": "#C4A074",
+    "butor_front": "#EDE8DC",
+    "pult": "#D8C7A8",
+    "padlo": "#B89B73",
+    "fem": "#A8875A",
+    "mennyezet": "#F9F8F3"
+   }
+  },
+  {
+   "id": "kavehab",
+   "nev": "Kávéhab és halvány menta",
+   "lecfal": true,
+   "szinek": {
+    "szek_karpit": "#9DB8A6",
+    "szek_noi_karpit": "#D8B09A",
+    "szek_vaz": "#8C7B66",
+    "fal_also": "#D9D0C0",
+    "fal_felso": "#F5F1E9",
+    "tegla": "#EEE7DA",
+    "butor_fa": "#CDAE82",
+    "butor_front": "#F4F0E6",
+    "pult": "#CBB596",
+    "padlo": "#C2A57F",
+    "fem": "#B38F5C",
+    "mennyezet": "#FCFBF7"
+   }
+  }
+ ]
+}
